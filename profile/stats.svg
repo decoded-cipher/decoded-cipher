@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Arjun Krishna&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 181, Total Commits  (last year) : 3053, Total PRs: 551, Total Issues: 115, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 181, Total Commits  (last year) : 3126, Total PRs: 551, Total Issues: 115, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 26.625233733652756;
+        stroke-dashoffset: 26.623615991599518;
       }
     }
   
